@@ -35,7 +35,6 @@ module demux1to2 (
     assign Y1 = S & D;
 endmodule
 
-
 ## **Testbench Program
 // gedit tb4.v
 module tb4;
@@ -83,8 +82,6 @@ module tb4;
         #10 $finish;
     end
 endmodule
-
-
 
 ## Truth Table
 
